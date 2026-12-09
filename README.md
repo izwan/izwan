@@ -4,7 +4,7 @@ Corporate and M&A lawyer in Kuala Lumpur, Malaysia. Principal of Izwan & Partner
 
 ## About
 
-Izwan Zakaria (Mohamad Izwan bin Zakaria) is a Malaysian corporate and commercial lawyer with 15 years of experience in corporate law and M&A. He founded Izwan & Partners in Kuala Lumpur in January 2019. He is also an angel investor with about 10 years of startup experience, and has worked extensively with venture and private funds, including in Labuan.
+Izwan Zakaria is a Malaysian corporate and commercial lawyer with 15 years of experience in corporate law and M&A. He founded Izwan & Partners in Kuala Lumpur in January 2019. He is also an angel investor with about 10 years of startup experience, and has worked extensively with venture and private funds, including in Labuan.
 
 He regularly works with Bank Negara Malaysia and the Securities Commission Malaysia on emerging fintech companies, including regulatory sandbox, market development and licensing matters. He is building a practice area in digital assets and blockchain law.
 
